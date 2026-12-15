@@ -30,7 +30,7 @@ Outputs:
 - `compare_tp53_deletion` compares *TP53* wild-type tumours with and without a *TP53* deletion.
 
 ## Answer
-In prostate adenocarcinoma, *TP53I3* expression did not differ between *TP53*-mutant and wild-type tumours (median log2 TPM 4.04 vs 3.92, difference +0.11, n = 58 vs 434, Mann–Whitney p = 0.57), so despite being a canonical p53 target it shows no detectable response to p53 loss in this cohort, although the small number of *TP53*-mutant prostate tumours limits power to detect a modest effect.
+In prostate adenocarcinoma, *TP53I3* expression shows no change between *TP53*-mutant and wild-type tumours (median log2 TPM of 4.04 vs 3.92, difference +0.11, n = 58 vs 434, Mann-Whitney p-value = 0.57), so despite being a canonical p53 target it shows no detectable response to p53 loss, although with only 58 *TP53*-mutant tumours, a small real effect could have easily been missed.
 
 ## Results
 | | |
