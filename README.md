@@ -48,6 +48,8 @@ In prostate adenocarcinoma, *TP53I3* expression did not differ between *TP53*-mu
 3. Mann-Whitney and medians rather than a t-test and means: expression data is skewed, with a few tumours expressing far more than the rest. Mann-Whitney compares ranks, so one extreme sample can't drag the result in a particular direction.
 4. Showing every sample in the figure: `plot_comparison` draws every sample as a point and puts n under each group, so it's clear the mutant group (n = 58) is much smaller than the wild-type group (n = 434).
 5. Choosing a deletion threshold: `tp53_cn` is continuous, so I chose -0.3 from the histogram, which is past the peak of copy-neutral tumours around 0 but still leaves 74 deleted tumours. Because this is a judgement call, I reran the test from -0.1 to -0.5. The direction stayed the same throughout, but it was only significant at -0.3 and above.
+6. Docstrings and comments: after my feedback on Project 1, all main functions use Google-style docstrings that describe each parameter and its type, as well as the return value. I also added a few more comments throughout explaining why, as Doran suggested I should.
+
 
 ## Code testing
 1. Every function in Notebooks 01 and 02 was checked against the worked example (*CDKN1A* in breast cancer), and all checks pass, including the expected *CDKN1A* fall of -0.65 log2 in *TP53*-mutant tumours.
